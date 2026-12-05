@@ -1,0 +1,11 @@
+{
+  "plans": [
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "logo": "/assets/icons/hms-logo.svg",
+      "price": { "original": 12.99, "discounted": 9.99, "period": "month" },
+      "selected": true
+    }
+  ]
+}

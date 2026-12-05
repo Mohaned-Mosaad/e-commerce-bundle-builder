@@ -1,0 +1,30 @@
+{
+  "protection": [
+    {
+      "id": "wyze-microsd-card",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "",
+      "colors": [],
+      "price": { "original": 41.96, "discounted": 41.96 },
+      "discountPercent": 0,
+      "defaultQuantity": 2,
+      "maxQuantity": 99,
+      "image": "main.png",
+      "largeImage": null
+    },
+    {
+      "id": "fast-shipping",
+      "name": "Fast Shipping",
+      "description": "",
+      "colors": [],
+      "price": { "original": 5.99, "discounted": 0 },
+      "discountPercent": 100,
+      "defaultQuantity": 1,
+      "maxQuantity": 1,
+      "image": "main.png",
+      "largeImage": null,
+      "isFree": true,
+      "icon": "/assets/icons/delivery.svg"
+    }
+  ]
+}
