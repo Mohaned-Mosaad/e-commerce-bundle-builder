@@ -5,9 +5,21 @@
       "name": "Wyze Cam v4",
       "description": "The clearest Wyze Cam ever made.",
       "colors": [
-        { "name": "White", "value": "white", "image": "white.png" },
-        { "name": "Grey", "value": "grey", "image": "grey.png" },
-        { "name": "Black", "value": "black", "image": "black.png" }
+        {
+          "name": "White",
+          "value": "white",
+          "image": "/assets/images/products/product1/white.png"
+        },
+        {
+          "name": "Grey",
+          "value": "grey",
+          "image": "/assets/images/products/product1/grey.png"
+        },
+        {
+          "name": "Black",
+          "value": "black",
+          "image": "/assets/images/products/product1/black.png"
+        }
       ],
       "price": { "original": 35.98, "discounted": 27.98 },
       "discountPercent": 22,
@@ -21,8 +33,16 @@
       "name": "Wyze Cam Pan v3",
       "description": "360° pan and 180° tilt security camera.",
       "colors": [
-        { "name": "White", "value": "white", "image": "white.png" },
-        { "name": "Black", "value": "black", "image": "black.png" }
+        {
+          "name": "White",
+          "value": "white",
+          "image": "/assets/images/products/product2/white.png"
+        },
+        {
+          "name": "Black",
+          "value": "black",
+          "image": "/assets/images/products/product2/black.png"
+        }
       ],
       "price": { "original": 39.98, "discounted": 34.98 },
       "discountPercent": 12,
@@ -36,8 +56,16 @@
       "name": "Wyze Cam Floodlight v2",
       "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
       "colors": [
-        { "name": "White", "value": "white", "image": "white.png" },
-        { "name": "Black", "value": "black", "image": "black.png" }
+        {
+          "name": "White",
+          "value": "white",
+          "image": "/assets/images/products/product3/white.png"
+        },
+        {
+          "name": "Black",
+          "value": "black",
+          "image": "/assets/images/products/product3/black.png"
+        }
       ],
       "price": { "original": 89.98, "discounted": 69.98 },
       "discountPercent": 22,
@@ -50,7 +78,13 @@
       "id": "wyze-duo-cam-doorbell",
       "name": "Wyze Duo Cam Doorbell",
       "description": "Two cameras. Two views. Double the porch protection.",
-      "colors": [{ "name": "White", "value": "white", "image": "main.png" }],
+      "colors": [
+        {
+          "name": "White",
+          "value": "white",
+          "image": "/assets/images/products/product4/main.png"
+        }
+      ],
       "price": { "original": 69.98, "discounted": 69.98 },
       "discountPercent": 0,
       "defaultQuantity": 0,
@@ -63,8 +97,16 @@
       "name": "Wyze Battery Cam Pro",
       "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
       "colors": [
-        { "name": "White", "value": "white", "image": "white.png" },
-        { "name": "Black", "value": "black", "image": "black.png" }
+        {
+          "name": "White",
+          "value": "white",
+          "image": "/assets/images/products/product5/white.png"
+        },
+        {
+          "name": "Black",
+          "value": "black",
+          "image": "/assets/images/products/product5/black.png"
+        }
       ],
       "price": { "original": 89.98, "discounted": 89.98 },
       "discountPercent": 0,
