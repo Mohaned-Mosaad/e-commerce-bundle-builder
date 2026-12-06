@@ -1,9 +1,9 @@
 export function Step3Sensors() {
   return (
-    <div className="p-6 flex-1 flex flex-col">
-      <div className="text-center text-gray-500 py-12">
+    <div className="flex flex-1 flex-col p-6">
+      <div className="py-12 text-center text-gray-c-500">
         Step 3: Choose your sensors - Coming Soon
       </div>
     </div>
-  );
+  )
 }

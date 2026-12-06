@@ -26,7 +26,7 @@ export function StepAccordionItem({
       <AccordionTrigger
         className={cn(
           "px-6 py-4 text-lg font-semibold text-obsidian transition-colors",
-          "border-t border-gray-300 bg-white",
+          "border-t border-gray-c-300 bg-white",
           "hover:bg-gray-50 focus:outline-none"
         )}
       >
