@@ -13,8 +13,8 @@
       "discountPercent": 22,
       "defaultQuantity": 1,
       "maxQuantity": 99,
-      "image": "main.png",
-      "largeImage": "large.png"
+      "image": "/assets/images/products/product1/main.png",
+      "largeImage": "/assets/images/products/product1/large.png"
     },
     {
       "id": "wyze-cam-pan-v3",
@@ -28,8 +28,8 @@
       "discountPercent": 12,
       "defaultQuantity": 2,
       "maxQuantity": 99,
-      "image": "main.png",
-      "largeImage": "large.png"
+      "image": "/assets/images/products/product2/main.png",
+      "largeImage": "/assets/images/products/product2/large.png"
     },
     {
       "id": "wyze-cam-floodlight-v2",
@@ -43,7 +43,7 @@
       "discountPercent": 22,
       "defaultQuantity": 0,
       "maxQuantity": 99,
-      "image": "main.png",
+      "image": "/assets/images/products/product3/main.png",
       "largeImage": null
     },
     {
@@ -55,7 +55,7 @@
       "discountPercent": 0,
       "defaultQuantity": 0,
       "maxQuantity": 99,
-      "image": "main.png",
+      "image": "/assets/images/products/product4/main.png",
       "largeImage": null
     },
     {
@@ -70,7 +70,7 @@
       "discountPercent": 0,
       "defaultQuantity": 0,
       "maxQuantity": 99,
-      "image": "main.png",
+      "image": "/assets/images/products/product5/main.png",
       "largeImage": null
     }
   ]
