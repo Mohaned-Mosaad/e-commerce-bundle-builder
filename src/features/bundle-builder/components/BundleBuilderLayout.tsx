@@ -8,7 +8,7 @@ import { ReviewSidebar } from "@/features/bundle-builder/components/ReviewSideba
 
 export function BundleBuilderLayout() {
   return (
-    <div className="container">
+    <div className="container lg:py-[50px]">
       <div className="flex w-full flex-1 gap-[29px] overflow-hidden">
         <div className="w-[768px] flex-1">
           <Accordion defaultValue={["step-1"]}>

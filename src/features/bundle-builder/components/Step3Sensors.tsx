@@ -8,7 +8,7 @@ export function Step3Sensors() {
   return (
     <div className="flex h-full flex-col gap-4">
       {/* Sensor grid - 2 columns on desktop, 1 on mobile */}
-      <div className="grid grid-cols-1 gap-[15px] md:grid-cols-2">
+      <div className="flex flex-wrap justify-center gap-[15px]">
         {sensors.map((sensor) => (
           <ProductCard
             key={sensor.id}

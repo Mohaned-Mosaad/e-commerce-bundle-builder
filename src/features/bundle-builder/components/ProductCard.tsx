@@ -38,7 +38,7 @@ export function ProductCard({
   return (
     <div
       className={cn(
-        "relative flex items-center gap-3 rounded-[10px] p-2.75 transition-all",
+        "relative flex max-w-[350px] items-center gap-3 rounded-[10px] p-2.75 transition-all",
         "bg-white",
         isSelected
           ? "border-wyse-purple/70 border-2 shadow-lg"
@@ -48,7 +48,7 @@ export function ProductCard({
       )}
       onClick={onToggle}
     >
-      <div className="relative flex h-full items-center gap-2">
+      <div className="relative flex h-full min-w-20 items-center justify-center gap-2">
         {/* Discount badge */}
         {product.discountPercent > 0 && (
           <div className="absolute top-0 left-0 z-10">

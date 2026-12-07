@@ -8,7 +8,7 @@ export function Step1Cameras() {
   return (
     <div className="flex h-full flex-col gap-4">
       {/* Camera grid - 2 columns on desktop, 1 on mobile */}
-      <div className="grid grid-cols-1 gap-[15px] md:grid-cols-2">
+      <div className="flex flex-wrap justify-center gap-[15px]">
         {cameras.map((camera) => (
           <ProductCard
             key={camera.id}
