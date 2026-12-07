@@ -11,7 +11,7 @@ export function BundleBuilderLayout() {
     <div className="container">
       <div className="flex w-full flex-1 gap-[29px] overflow-hidden">
         <div className="w-[768px] flex-1">
-          <Accordion>
+          <Accordion defaultValue={["step-1"]}>
             <StepAccordionItem
               value="step-1"
               stepNumber={1}
