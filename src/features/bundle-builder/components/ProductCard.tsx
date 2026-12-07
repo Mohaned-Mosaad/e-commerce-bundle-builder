@@ -6,14 +6,14 @@ import {
   LearnMoreLink,
   PriceDisplay,
   QuantitySelector,
-} from "./_components/CameraProductCard"
+} from "./_components/ProductCard"
 
 import { Badge } from "@/components/ui/badge"
 
-import type { Camera } from "@/types/bundle"
+import type { BaseProduct } from "@/types/bundle"
 
-interface CameraProductCardProps {
-  product: Camera
+interface ProductCardProps {
+  product: BaseProduct
   quantity: number
   selectedColor: string
   isSelected: boolean
@@ -24,7 +24,7 @@ interface CameraProductCardProps {
   className?: string
 }
 
-export function CameraProductCard({
+export function ProductCard({
   product,
   quantity,
   isSelected,
@@ -34,7 +34,7 @@ export function CameraProductCard({
   className,
   onColorChange,
   selectedColor,
-}: CameraProductCardProps) {
+}: ProductCardProps) {
   return (
     <div
       className={cn(
@@ -48,7 +48,7 @@ export function CameraProductCard({
       )}
       onClick={onToggle}
     >
-      <div className="relative flex items-center gap-2">
+      <div className="relative flex h-full items-center gap-2">
         {/* Discount badge */}
         {product.discountPercent > 0 && (
           <div className="absolute top-0 left-0 z-10">

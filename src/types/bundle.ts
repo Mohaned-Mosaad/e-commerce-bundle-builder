@@ -21,24 +21,6 @@ export type BaseProduct = {
   maxQuantity: number
   image: string
   largeImage?: string
-}
-
-export type Camera = BaseProduct
-
-export type Plan = {
-  id: string
-  name: string
-  logo: string
-  price: ProductPrice
-  selected?: boolean
-}
-
-export type Sensor = BaseProduct & {
-  required?: boolean
-  isFree?: boolean
-}
-
-export type Protection = BaseProduct & {
   isFree?: boolean
   icon?: string
 }

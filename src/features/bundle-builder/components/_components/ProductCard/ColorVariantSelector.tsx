@@ -1,9 +1,9 @@
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils/cn"
-import type { Camera } from "@/types/bundle"
+import type { BaseProduct } from "@/types/bundle"
 
 interface ColorVariantSelectorProps {
-  colors: Camera["colors"]
+  colors: BaseProduct["colors"]
   selectedColor: string
   onChange: (color: string) => void
   disabled?: boolean

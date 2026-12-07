@@ -1,8 +1,8 @@
 import camerasData from "@/data/cameras.json"
-import { CameraProductCard } from "./CameraProductCard"
-import type { Camera } from "@/types/bundle"
+import { ProductCard } from "./ProductCard"
+import type { BaseProduct } from "@/types/bundle"
 
-const cameras = camerasData.cameras as Array<Camera>
+const cameras = camerasData.cameras as Array<BaseProduct>
 
 export function Step1Cameras() {
   return (
@@ -10,7 +10,7 @@ export function Step1Cameras() {
       {/* Camera grid - 2 columns on desktop, 1 on mobile */}
       <div className="grid grid-cols-1 gap-[15px] md:grid-cols-2">
         {cameras.map((camera) => (
-          <CameraProductCard
+          <ProductCard
             key={camera.id}
             product={camera}
             quantity={camera.defaultQuantity}
