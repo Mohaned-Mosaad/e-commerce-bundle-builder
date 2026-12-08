@@ -29,7 +29,7 @@ export function ColorVariantSelector({
           disabled={disabled}
           variant={"ghost"}
           className={cn(
-            "px-.75 relative inline-flex h-7 max-w-[65px] items-center justify-center gap-0 rounded-[2px] py-px transition-all",
+            "relative inline-flex h-7 max-w-[65px] items-center justify-center gap-0 rounded-[2px] px-1 py-px transition-all",
             "border",
             selectedColor === color.value
               ? "border-savings-green bg-green-tint"
