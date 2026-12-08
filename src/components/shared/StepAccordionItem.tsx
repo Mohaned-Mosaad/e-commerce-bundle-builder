@@ -43,7 +43,7 @@ export function StepAccordionItem({
       <AccordionTrigger
         className={cn(
           "px-4 py-5.5 text-[22px] font-semibold text-obsidian transition-colors data-panel-open:bg-purple-light",
-          "bg-white",
+          "bg-white transition-[padding] aria-expanded:py-4",
           "hover:bg-gray-50 focus:outline-none",
           "**:data-[slot=accordion-trigger-icon]:hidden"
         )}
@@ -56,9 +56,6 @@ export function StepAccordionItem({
             Step {stepNumber}: {title}
           </div>
 
-          {/* <div className="hidden text-sm text-wyze-purple group-data-panel-open:block">
-            {besideIcon}
-          </div> */}
           <div className="flex items-center gap-2">
             <div
               className={cn(
@@ -77,7 +74,7 @@ export function StepAccordionItem({
           </div>
         </div>
       </AccordionTrigger>
-      <AccordionContent className="p-[15px]">{children}</AccordionContent>
+      <AccordionContent className="p-[15px] pt-0">{children}</AccordionContent>
     </AccordionItem>
   )
 }
