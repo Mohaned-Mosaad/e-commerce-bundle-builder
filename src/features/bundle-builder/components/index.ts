@@ -1,3 +1,4 @@
 import { BundleBuilderLayout } from "./BundleBuilderLayout"
+import { PlanCard } from "./PlanCard"
 
-export { BundleBuilderLayout }
+export { BundleBuilderLayout, PlanCard }

@@ -21,3 +21,12 @@ export type BaseProduct = {
   image: string
   largeImage?: string
 }
+
+export type PlanProduct = {
+  id: string
+  name: string
+  image: string
+  price: ProductPrice
+  discountPercent: number
+  description: string
+}

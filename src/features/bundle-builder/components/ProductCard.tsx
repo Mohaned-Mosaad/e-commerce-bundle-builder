@@ -1,15 +1,16 @@
 import { cn } from "@/lib/utils/cn"
 
-import {
-  ProductImage,
-  ColorVariantSelector,
-  LearnMoreLink,
-} from "./_components/ProductCard"
+import { ColorVariantSelector } from "./_components/ProductCard"
 
 import { Badge } from "@/components/ui/badge"
 
 import type { BaseProduct } from "@/types/bundle"
-import { PriceDisplay, QuantitySelector } from "@/components/shared"
+import {
+  LearnMoreLink,
+  PriceDisplay,
+  ProductImage,
+  QuantitySelector,
+} from "@/components/shared"
 
 interface ProductCardProps {
   product: BaseProduct

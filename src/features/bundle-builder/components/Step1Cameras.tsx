@@ -13,7 +13,7 @@ export function Step1Cameras() {
           <ProductCard
             key={camera.id}
             product={camera}
-            quantity={camera.defaultQuantity}
+            quantity={1}
             selectedColor={camera.colors[0]?.value}
             isSelected={false}
             onQuantityChange={() => {}}

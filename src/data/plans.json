@@ -4,7 +4,9 @@
       "id": "cam-unlimited",
       "name": "Cam Unlimited",
       "image": "/assets/images/plans/plan1/main.svg",
-      "price": { "original": 12.99, "discounted": 9.99, "period": "month" }
+      "price": { "original": 12.99, "discounted": 9.99, "period": "month" },
+      "discountPercent": 23,
+      "description": "Unlimited cameras, 14-day cloud storage, and more."
     }
   ]
 }
