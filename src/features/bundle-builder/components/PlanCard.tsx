@@ -31,7 +31,7 @@ export function PlanCard({
       )}
       onClick={onToggle}
     >
-      <div className="relative flex h-full min-w-20 items-center justify-center gap-2">
+      <div className="relative flex h-full min-w-15 items-center justify-center gap-2">
         {/* Discount badge */}
         {product.discountPercent > 0 && (
           <div className="absolute top-0 left-0 z-10">
@@ -45,7 +45,7 @@ export function PlanCard({
         <ProductImage
           src={product.image}
           alt={product.name}
-          className="w-full max-w-[100px]"
+          className="w-full max-w-25"
         />
       </div>
 

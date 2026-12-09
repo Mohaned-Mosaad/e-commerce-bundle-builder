@@ -36,7 +36,7 @@ export function StepAccordionItem({
         "border-gray-c-800 not-data-open:border-b"
       )}
     >
-      <div className="border-b border-gray-c-800 px-[15px] py-[5px] text-xs text-gray-c-700 uppercase">
+      <div className="border-b border-gray-c-800 p-[15px] pb-[5px] text-xs text-gray-c-700 uppercase">
         {overTitle}
       </div>
 
