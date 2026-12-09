@@ -60,7 +60,7 @@ export function ProductCard({
 
         {/* Product image */}
         <ProductImage
-          src={product.largeImage || product.image}
+          src={product.image}
           alt={product.name}
           className="w-full max-w-[100px]"
         />

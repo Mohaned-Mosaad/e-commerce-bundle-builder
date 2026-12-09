@@ -19,7 +19,6 @@ export type BaseProduct = {
   discountPercent: number
   maxQuantity: number
   image: string
-  largeImage?: string
 }
 
 export type PlanProduct = {

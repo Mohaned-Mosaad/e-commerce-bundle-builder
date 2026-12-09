@@ -24,8 +24,7 @@
       "price": { "original": 35.98, "discounted": 27.98 },
       "discountPercent": 22,
       "maxQuantity": 99,
-      "image": "/assets/images/products/product1/main.png",
-      "largeImage": "/assets/images/products/product1/large.png"
+      "image": "/assets/images/products/product1/main.png"
     },
     {
       "id": "wyze-cam-pan-v3",
@@ -46,8 +45,7 @@
       "price": { "original": 39.98, "discounted": 34.98 },
       "discountPercent": 12,
       "maxQuantity": 99,
-      "image": "/assets/images/products/product2/main.png",
-      "largeImage": "/assets/images/products/product2/large.png"
+      "image": "/assets/images/products/product2/main.png"
     },
     {
       "id": "wyze-cam-floodlight-v2",
@@ -68,8 +66,7 @@
       "price": { "original": 89.98, "discounted": 69.98 },
       "discountPercent": 22,
       "maxQuantity": 99,
-      "image": "/assets/images/products/product3/main.png",
-      "largeImage": null
+      "image": "/assets/images/products/product3/main.png"
     },
     {
       "id": "wyze-duo-cam-doorbell",
@@ -85,8 +82,7 @@
       "price": { "original": 69.98, "discounted": 69.98 },
       "discountPercent": 0,
       "maxQuantity": 99,
-      "image": "/assets/images/products/product4/main.png",
-      "largeImage": null
+      "image": "/assets/images/products/product4/main.png"
     },
     {
       "id": "wyze-battery-cam-pro",
@@ -107,8 +103,7 @@
       "price": { "original": 89.98, "discounted": 89.98 },
       "discountPercent": 0,
       "maxQuantity": 99,
-      "image": "/assets/images/products/product5/main.png",
-      "largeImage": null
+      "image": "/assets/images/products/product5/main.png"
     }
   ]
 }
