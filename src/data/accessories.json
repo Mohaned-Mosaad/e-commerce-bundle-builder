@@ -1,5 +1,5 @@
 {
-  "protection": [
+  "accessories": [
     {
       "id": "wyze-microsd-card",
       "name": "Wyze MicroSD Card (256GB)",
@@ -7,10 +7,8 @@
       "colors": [],
       "price": { "original": 41.96, "discounted": 41.96 },
       "discountPercent": 0,
-      "defaultQuantity": 2,
       "maxQuantity": 99,
-      "image": "main.png",
-      "largeImage": null
+      "image": "/assets/images/accessories/wyze-microsd-card.png"
     }
   ]
 }

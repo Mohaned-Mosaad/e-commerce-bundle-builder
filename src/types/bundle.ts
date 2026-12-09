@@ -17,10 +17,7 @@ export type BaseProduct = {
   colors: ColorVariant[]
   price: ProductPrice
   discountPercent: number
-  defaultQuantity: number
   maxQuantity: number
   image: string
   largeImage?: string
-  isFree?: boolean
-  icon?: string
 }

@@ -23,7 +23,6 @@
       ],
       "price": { "original": 35.98, "discounted": 27.98 },
       "discountPercent": 22,
-      "defaultQuantity": 1,
       "maxQuantity": 99,
       "image": "/assets/images/products/product1/main.png",
       "largeImage": "/assets/images/products/product1/large.png"
@@ -46,7 +45,6 @@
       ],
       "price": { "original": 39.98, "discounted": 34.98 },
       "discountPercent": 12,
-      "defaultQuantity": 2,
       "maxQuantity": 99,
       "image": "/assets/images/products/product2/main.png",
       "largeImage": "/assets/images/products/product2/large.png"
@@ -69,7 +67,6 @@
       ],
       "price": { "original": 89.98, "discounted": 69.98 },
       "discountPercent": 22,
-      "defaultQuantity": 0,
       "maxQuantity": 99,
       "image": "/assets/images/products/product3/main.png",
       "largeImage": null
@@ -87,7 +84,6 @@
       ],
       "price": { "original": 69.98, "discounted": 69.98 },
       "discountPercent": 0,
-      "defaultQuantity": 0,
       "maxQuantity": 99,
       "image": "/assets/images/products/product4/main.png",
       "largeImage": null
@@ -110,7 +106,6 @@
       ],
       "price": { "original": 89.98, "discounted": 89.98 },
       "discountPercent": 0,
-      "defaultQuantity": 0,
       "maxQuantity": 99,
       "image": "/assets/images/products/product5/main.png",
       "largeImage": null

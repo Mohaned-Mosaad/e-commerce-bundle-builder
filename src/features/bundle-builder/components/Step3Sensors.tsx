@@ -13,7 +13,7 @@ export function Step3Sensors() {
           <ProductCard
             key={sensor.id}
             product={sensor}
-            quantity={sensor.defaultQuantity}
+            quantity={1}
             selectedColor={sensor.colors[0]?.value || ""}
             isSelected={false}
             onQuantityChange={() => {}}

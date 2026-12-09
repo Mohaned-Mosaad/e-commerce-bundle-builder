@@ -7,11 +7,9 @@
       "colors": [],
       "price": { "original": 59.98, "discounted": 59.98 },
       "discountPercent": 0,
-      "defaultQuantity": 2,
       "maxQuantity": 99,
       "image": "/assets/images/products/product6/main.png",
-      "largeImage": "/assets/images/products/product6/main.png",
-      "required": false
+      "largeImage": "/assets/images/products/product6/main.png"
     },
     {
       "id": "wyze-sense-hub",
@@ -20,12 +18,9 @@
       "colors": [],
       "price": { "original": 29.92, "discounted": 0 },
       "discountPercent": 100,
-      "defaultQuantity": 1,
       "maxQuantity": 1,
       "image": "/assets/images/products/product7/main.png",
-      "largeImage": "/assets/images/products/product7/main.png",
-      "required": true,
-      "isFree": true
+      "largeImage": "/assets/images/products/product7/main.png"
     }
   ]
 }
