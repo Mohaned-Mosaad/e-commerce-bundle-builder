@@ -1,9 +1,11 @@
 import { Accordion } from "@/components/ui/accordion"
 import { StepAccordionItem } from "@/components/shared/StepAccordionItem"
+
 import { Step1Cameras } from "@/features/bundle-builder/components/Step1Cameras"
 import { Step2Plan } from "@/features/bundle-builder/components/Step2Plan"
 import { Step3Sensors } from "@/features/bundle-builder/components/Step3Sensors"
-import { Step4Protection } from "@/features/bundle-builder/components/Step4Protection"
+import { Step4Accessories } from "@/features/bundle-builder/components/Step4Accessories"
+
 import { NextStepButton } from "./NextStepButton"
 import { ReviewSidebar } from "./ReviewSidebar"
 import {
@@ -42,8 +44,8 @@ const steps = [
   {
     value: "step-4",
     stepNumber: 4,
-    title: "Add extra protection",
-    content: <Step4Protection />,
+    title: "Add extra accessories",
+    content: <Step4Accessories />,
     selectedItems: 4,
     imgSrc: step4_icon,
   },
