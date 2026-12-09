@@ -21,7 +21,7 @@ export function PriceDisplay({
       {original !== undefined && original !== discounted && (
         <span
           className={cn(
-            "text-base font-normal text-price-original line-through",
+            "text-base font-normal tracking-[.6px] text-price-original line-through",
             originalPriceClassName
           )}
         >
@@ -31,7 +31,7 @@ export function PriceDisplay({
 
       <span
         className={cn(
-          "text-base font-normal text-gray-c-utility",
+          "text-base font-normal tracking-[.6px] text-gray-c-utility",
           discountedPriceClassName
         )}
       >

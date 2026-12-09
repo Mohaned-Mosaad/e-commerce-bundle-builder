@@ -93,7 +93,7 @@ export function BundleBuilderLayout() {
           </Accordion>
         </div>
 
-        <div className="hidden w-[399px] lg:block">
+        <div className="hidden w-[399px] self-start lg:block">
           <ReviewSidebar />
         </div>
       </div>
