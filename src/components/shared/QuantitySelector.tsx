@@ -9,6 +9,7 @@ interface QuantitySelectorProps {
   disabled?: boolean
   className?: string
   showLabel?: boolean
+  buttonClassName?: string
 }
 
 export function QuantitySelector({
@@ -18,6 +19,7 @@ export function QuantitySelector({
   max = 99,
   disabled = false,
   className,
+  buttonClassName,
 }: QuantitySelectorProps) {
   return (
     <div
@@ -37,7 +39,8 @@ export function QuantitySelector({
         aria-label="Decrease quantity"
         className={cn(
           "size-5 rounded-sm p-1",
-          "border-2 bg-gray-c-100 disabled:border-gray-c-200 disabled:bg-transparent"
+          "border-2 bg-gray-c-100 disabled:border-gray-c-200 disabled:bg-transparent",
+          buttonClassName
         )}
       >
         <div className="flex size-full items-center justify-center">
@@ -64,7 +67,8 @@ export function QuantitySelector({
         aria-label="Increase quantity"
         className={cn(
           "size-5 rounded-sm p-1",
-          "border-2 bg-gray-c-100 disabled:border-gray-c-200 disabled:bg-transparent"
+          "border-2 bg-gray-c-100 disabled:border-gray-c-200 disabled:bg-transparent",
+          buttonClassName
         )}
       >
         <div className="flex size-full items-center justify-center">

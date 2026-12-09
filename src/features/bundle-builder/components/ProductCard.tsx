@@ -4,13 +4,12 @@ import {
   ProductImage,
   ColorVariantSelector,
   LearnMoreLink,
-  PriceDisplay,
-  QuantitySelector,
 } from "./_components/ProductCard"
 
 import { Badge } from "@/components/ui/badge"
 
 import type { BaseProduct } from "@/types/bundle"
+import { PriceDisplay, QuantitySelector } from "@/components/shared"
 
 interface ProductCardProps {
   product: BaseProduct
