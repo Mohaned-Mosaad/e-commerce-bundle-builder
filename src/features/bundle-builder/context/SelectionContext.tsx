@@ -37,17 +37,44 @@ type SelectionContextType = {
   getColor: (category: Category, id: string) => string
   isPlanSelected: (planId: string) => boolean
   resetSelection: () => void
+  saveSelection: () => void
 }
 
 const SelectionContext = createContext<SelectionContextType | undefined>(
   undefined
 )
 
-const initialState: SelectionState = {
-  cameras: [],
-  sensors: [],
-  accessories: [],
-  plan: null,
+const STORAGE_KEY = "savedBundleSystem"
+
+function loadInitialState(): SelectionState {
+  if (typeof window === "undefined") {
+    return {
+      cameras: [],
+      sensors: [],
+      accessories: [],
+      plan: null,
+    }
+  }
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY)
+    if (stored) {
+      const parsed = JSON.parse(stored)
+      return {
+        cameras: parsed.cameras ?? [],
+        sensors: parsed.sensors ?? [],
+        accessories: parsed.accessories ?? [],
+        plan: parsed.plan ?? null,
+      }
+    }
+  } catch {
+    // Ignore parse errors, return empty state
+  }
+  return {
+    cameras: [],
+    sensors: [],
+    accessories: [],
+    plan: null,
+  }
 }
 
 // Pure helper: apply changes to one item in one category
@@ -66,7 +93,7 @@ function patchItem(
 }
 
 export function SelectionProvider({ children }: { children: ReactNode }) {
-  const [state, setState] = useState(initialState)
+  const [state, setState] = useState(loadInitialState)
 
   const toggle = useCallback((category: Category, product: BaseProduct) => {
     setState((prev) => {
@@ -110,7 +137,15 @@ export function SelectionProvider({ children }: { children: ReactNode }) {
     }))
   }, [])
 
-  const resetSelection = useCallback(() => setState(initialState), [])
+  const resetSelection = useCallback(() => setState(loadInitialState()), [])
+
+  const saveSelection = useCallback(() => {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
+    } catch {
+      // Ignore serialization errors
+    }
+  }, [state])
 
   const value = useMemo<SelectionContextType>(() => {
     const find = (category: Category, id: string) =>
@@ -123,12 +158,21 @@ export function SelectionProvider({ children }: { children: ReactNode }) {
       setColor,
       selectPlan,
       resetSelection,
+      saveSelection,
       isSelected: (category, id) => !!find(category, id),
       getQuantity: (category, id) => find(category, id)?.quantity ?? 0,
       getColor: (category, id) => find(category, id)?.selectedColor ?? "",
       isPlanSelected: (planId) => state.plan?.product.id === planId,
     }
-  }, [state, toggle, setQuantity, setColor, selectPlan, resetSelection])
+  }, [
+    state,
+    toggle,
+    setQuantity,
+    setColor,
+    selectPlan,
+    resetSelection,
+    saveSelection,
+  ])
 
   return (
     <SelectionContext.Provider value={value}>

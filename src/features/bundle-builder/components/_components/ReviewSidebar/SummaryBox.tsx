@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button"
+import { useSelection } from "@/features/bundle-builder/context"
 
 function SummaryBox({
   originalTotal,
@@ -11,6 +12,8 @@ function SummaryBox({
   savings: number
   monthly: number
 }) {
+  const { saveSelection } = useSelection()
+
   return (
     <div className="border-gray-c-300 pt-4 lg:border-t">
       <div className="flex items-start gap-4 md:flex-col lg:flex-row">
@@ -65,9 +68,14 @@ function SummaryBox({
         Checkout
       </Button>
 
-      <p className="mt-4 text-center text-[14px] leading-[1.2] text-gray-c-600 italic underline">
+      <Button
+        type="button"
+        variant={"ghost"}
+        onClick={saveSelection}
+        className="mt-4 h-auto w-full bg-transparent px-0 py-0 font-tt-norms-pro text-[14px] leading-[1.2] text-gray-c-600 italic underline transition-colors hover:text-gray-c-800"
+      >
         Save my system for later
-      </p>
+      </Button>
     </div>
   )
 }
