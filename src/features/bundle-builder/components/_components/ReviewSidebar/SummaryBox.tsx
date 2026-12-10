@@ -40,7 +40,7 @@ function SummaryBox({
 
       <Button
         type="button"
-        className="w-full rounded-[4px] bg-wyze-purple px-4 py-3.5 text-[17px] font-bold text-white transition-colors hover:bg-wyze-purple/90"
+        className="h-auto w-full rounded-[4px] bg-wyze-purple px-4 py-3.5 font-tt-norms-pro text-[17px] font-bold text-white transition-colors hover:bg-wyze-purple/90"
       >
         Checkout
       </Button>
