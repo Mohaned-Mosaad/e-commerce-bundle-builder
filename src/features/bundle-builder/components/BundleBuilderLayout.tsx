@@ -16,6 +16,7 @@ import {
   step4_icon,
 } from "@/assets/images/svg"
 import { useState } from "react"
+import { cn } from "cn"
 
 type Step = {
   value: "step-1" | "step-2" | "step-3" | "step-4"
@@ -69,14 +70,23 @@ export function BundleBuilderLayout() {
   }
 
   return (
-    <div className="container lg:py-[50px]">
-      <div className="flex w-full flex-1 gap-[29px] overflow-hidden">
-        <div className="w-[768px] flex-1">
+    <div className="container pt-[31px] lg:py-[50px]">
+      <div
+        className={cn(
+          "flex flex-col justify-center lg:flex-row lg:gap-[29px]",
+          "lg:items-start"
+        )}
+      >
+        <h1 className="w-full px-[21px] pb-5 text-center text-[32px] leading-[110%] font-bold tracking-tight text-gray-c-800 lg:hidden">
+          Let’s get started!
+        </h1>
+
+        <div className="flex-1 lg:w-[768px]">
           <Accordion
             value={openSteps}
             onValueChange={setOpenSteps}
             defaultValue={["step-1"]}
-            className={"space-y-3"}
+            className={"md:space-y-3"}
           >
             {steps.map((step, idx, arr) => (
               <StepAccordionItem
@@ -102,9 +112,7 @@ export function BundleBuilderLayout() {
           </Accordion>
         </div>
 
-        <div className="hidden w-[399px] self-start lg:block">
-          <ReviewSidebar />
-        </div>
+        <ReviewSidebar className="w-full md:w-[399px] lg:block lg:rounded-lg" />
       </div>
     </div>
   )

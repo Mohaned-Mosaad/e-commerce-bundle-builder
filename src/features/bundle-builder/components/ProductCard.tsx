@@ -38,7 +38,7 @@ export function ProductCard({
   return (
     <div
       className={cn(
-        "relative flex max-w-[350px] items-center gap-3 rounded-[10px] p-2.75 transition-all",
+        "relative flex max-w-[340px] items-center gap-3 rounded-[10px] p-2.75 transition-all",
         "border-2 bg-white",
         isSelected ? "border-wyze-purple/70" : "border-transparent",
         "overflow-clip",

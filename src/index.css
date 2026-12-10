@@ -170,8 +170,8 @@
   }
 }
 
-@layer utilities {
-  .container {
-    @apply mx-auto w-full max-w-[1196px] sm:w-[768px] lg:w-[1024px] xl:w-[1280px];
-  }
+@utility container {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1196px;
 }

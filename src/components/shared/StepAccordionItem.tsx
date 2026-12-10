@@ -32,7 +32,7 @@ export function StepAccordionItem({
       value={value}
       className={cn(
         className,
-        "data-open:rounded-lg data-open:bg-purple-light data-open:not-last:border-b-0",
+        "w-full data-open:rounded-lg data-open:bg-purple-light data-open:not-last:border-b-0",
         "border-gray-c-800 not-data-open:border-b"
       )}
     >
@@ -42,7 +42,7 @@ export function StepAccordionItem({
 
       <AccordionTrigger
         className={cn(
-          "px-4 py-5.5 text-[22px] font-semibold text-obsidian transition-colors data-panel-open:bg-purple-light",
+          "px-[15px] py-5.5 text-[18px] font-semibold text-obsidian transition-colors data-panel-open:bg-purple-light md:text-[22px]",
           "bg-white transition-[padding] aria-expanded:py-4",
           "hover:bg-gray-50 focus:outline-none",
           "**:data-[slot=accordion-trigger-icon]:hidden"
@@ -50,7 +50,7 @@ export function StepAccordionItem({
       >
         <div className="flex w-full items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            <div className="mb-1 flex size-6.5 items-center gap-2 text-sm font-normal text-gray-c-700">
+            <div className="mb-1 flex size-4.25 shrink-0 items-center gap-2 text-sm font-normal text-gray-c-700 md:size-6.5">
               <img src={imgSrc} alt="Step icon" className="w-full" />
             </div>
             Step {stepNumber}: {title}
@@ -59,7 +59,7 @@ export function StepAccordionItem({
           <div className="flex items-center gap-2">
             <div
               className={cn(
-                "hidden text-sm text-wyze-purple",
+                "text-sm text-wyze-purple lg:hidden",
                 "group-aria-expanded/accordion-trigger:block"
               )}
             >
@@ -69,7 +69,7 @@ export function StepAccordionItem({
             <img
               src={carrot_up}
               alt="trigger icon"
-              className="group-aria-expanded/accordion-trigger:rotate-180"
+              className="rotate-180 group-aria-expanded/accordion-trigger:rotate-0"
             />
           </div>
         </div>
