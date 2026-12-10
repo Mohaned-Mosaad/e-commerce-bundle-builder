@@ -12,14 +12,34 @@ function SummaryBox({
   monthly: number
 }) {
   return (
-    <div className="mt-auto border-t border-gray-c-300 pt-4">
-      <div className="flex items-start gap-4">
-        <img
-          src="/assets/images/satisfaction-badge.png"
-          alt="Satisfaction guarantee"
-          className="size-[78px] shrink-0 object-cover"
-        />
-        <div className="flex flex-1 flex-col items-end gap-2">
+    <div className="border-gray-c-300 pt-4 lg:border-t">
+      <div className="flex items-start gap-4 md:flex-col lg:flex-row">
+        <div className="md:hidden lg:block">
+          <img
+            src="/assets/images/satisfaction-badge.png"
+            alt="Satisfaction guarantee"
+            className="size-[60px] shrink-0 object-cover lg:size-[78px]"
+          />
+        </div>
+
+        <div className="hidden items-center gap-4 md:flex lg:hidden">
+          <img
+            src="/assets/images/satisfaction-badge.png"
+            alt="Satisfaction guarantee"
+            className="w-[130px] shrink-0 object-cover"
+          />
+
+          <div className="space-y-3">
+            <p className="font-bold">30-day hassle-free returns</p>
+
+            <p>
+              If you're not totally in love with the product, we will refund you
+              100%.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-1 flex-col items-end gap-2 md:w-full md:flex-row md:justify-between lg:w-auto lg:flex-col">
           <p className="rounded-[3px] bg-wyze-purple px-2 py-1.25 text-[12px] leading-none font-medium tracking-[-0.6px] whitespace-nowrap text-white">
             as low as {`$${monthly.toFixed(2)}`}/mo
           </p>

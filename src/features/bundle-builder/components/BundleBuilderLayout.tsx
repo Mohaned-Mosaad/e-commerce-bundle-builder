@@ -112,7 +112,7 @@ export function BundleBuilderLayout() {
           </Accordion>
         </div>
 
-        <ReviewSidebar className="w-full md:w-[399px] lg:block lg:rounded-lg" />
+        <ReviewSidebar className="lg:w-[399px] lg:rounded-lg" />
       </div>
     </div>
   )

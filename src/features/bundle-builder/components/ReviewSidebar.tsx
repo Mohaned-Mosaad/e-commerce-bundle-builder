@@ -12,12 +12,13 @@ export function ReviewSidebar({ className }: { className?: string }) {
     useReviewSummary()
 
   return (
-    <div className={cn("h-full bg-purple-light", className)}>
-      <h2 className="p-[15px] pb-[5px] text-[12px] leading-none font-medium tracking-[1.6px] text-gray-c-600 uppercase">
+    <div className={cn("bg-purple-light", className)}>
+      <h2 className="p-[15px] pb-[5px] text-[12px] leading-none font-medium tracking-[1.6px] text-gray-c-600 uppercase sm:hidden lg:block">
         Review
       </h2>
-      <div className="mx-auto max-w-[399px]">
-        <div className="p-5 pb-[31px]">
+
+      <div className="mx-auto items-start p-5 pb-[31px] sm:flex sm:gap-4 md:gap-[52px] lg:block">
+        <div>
           <h3 className="mb-[5px] text-[22px] leading-none font-semibold whitespace-nowrap text-obsidian">
             Your security system
           </h3>
@@ -35,14 +36,14 @@ export function ReviewSidebar({ className }: { className?: string }) {
               </SectionWrapper>
             ))}
           </div>
-
-          <SummaryBox
-            originalTotal={originalTotal}
-            discountedTotal={discountedTotal}
-            savings={savings}
-            monthly={monthly}
-          />
         </div>
+
+        <SummaryBox
+          originalTotal={originalTotal}
+          discountedTotal={discountedTotal}
+          savings={savings}
+          monthly={monthly}
+        />
       </div>
     </div>
   )
