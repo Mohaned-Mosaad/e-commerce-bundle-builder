@@ -8,6 +8,7 @@ import { Step4Accessories } from "@/features/bundle-builder/components/Step4Acce
 
 import { NextStepButton } from "./NextStepButton"
 import { ReviewSidebar } from "./ReviewSidebar"
+import { useSelection } from "../context"
 import {
   step1_icon,
   step2_icon,
@@ -16,44 +17,52 @@ import {
 } from "@/assets/images/svg"
 import { useState } from "react"
 
-const steps = [
-  {
-    value: "step-1",
-    stepNumber: 1,
-    title: "Choose your cameras",
-    content: <Step1Cameras />,
-    selectedItems: 0,
-    imgSrc: step1_icon,
-  },
-  {
-    value: "step-2",
-    stepNumber: 2,
-    title: "Choose your plan",
-    content: <Step2Plan />,
-    selectedItems: 2,
-    imgSrc: step2_icon,
-  },
-  {
-    value: "step-3",
-    stepNumber: 3,
-    title: "Choose your sensors",
-    content: <Step3Sensors />,
-    selectedItems: 1,
-    imgSrc: step3_icon,
-  },
-  {
-    value: "step-4",
-    stepNumber: 4,
-    title: "Add extra accessories",
-    content: <Step4Accessories />,
-    selectedItems: 4,
-    imgSrc: step4_icon,
-  },
-] as const
-
-type Step = (typeof steps)[number]
+type Step = {
+  value: "step-1" | "step-2" | "step-3" | "step-4"
+  stepNumber: number
+  title: string
+  content: React.ReactNode
+  selectedItems: number
+  imgSrc: string
+}
 
 export function BundleBuilderLayout() {
+  const { state } = useSelection()
+  const steps = [
+    {
+      value: "step-1",
+      stepNumber: 1,
+      title: "Choose your cameras",
+      content: <Step1Cameras />,
+      selectedItems: state.cameras.length,
+      imgSrc: step1_icon,
+    },
+    {
+      value: "step-2",
+      stepNumber: 2,
+      title: "Choose your plan",
+      content: <Step2Plan />,
+      selectedItems: state.plan ? 1 : 0,
+      imgSrc: step2_icon,
+    },
+    {
+      value: "step-3",
+      stepNumber: 3,
+      title: "Choose your sensors",
+      content: <Step3Sensors />,
+      selectedItems: state.sensors.length,
+      imgSrc: step3_icon,
+    },
+    {
+      value: "step-4",
+      stepNumber: 4,
+      title: "Add extra accessories",
+      content: <Step4Accessories />,
+      selectedItems: state.accessories.length,
+      imgSrc: step4_icon,
+    },
+  ] as const
+
   const [openSteps, setOpenSteps] = useState<Step["value"][]>(["step-1"])
   const goToStep = (value: Step["value"]) => {
     setOpenSteps([value]) // closes current, opens next

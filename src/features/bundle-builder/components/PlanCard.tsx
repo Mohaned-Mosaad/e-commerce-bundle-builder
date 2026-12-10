@@ -22,14 +22,16 @@ export function PlanCard({
     <div
       className={cn(
         "relative flex max-w-[350px] items-center gap-3 rounded-[10px] p-2.75 transition-all",
-        "bg-white",
-        isSelected
-          ? "border-wyse-purple/70 border-2 shadow-lg"
-          : "border border-gray-c-300 hover:border-gray-400",
+        "border-2 bg-white",
+        isSelected ? "border-wyze-purple/70" : "border-transparent",
         "overflow-clip",
         className
       )}
-      onClick={onToggle}
+      onClick={(e) => {
+        const target = e.target as HTMLElement
+        if (target.closest("button, a, input, select, [data-no-toggle]")) return
+        onToggle()
+      }}
     >
       <div className="relative flex h-full min-w-15 items-center justify-center gap-2">
         {/* Discount badge */}

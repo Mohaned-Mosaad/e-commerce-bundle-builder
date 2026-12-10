@@ -1,28 +1,34 @@
 import { useMemo, type ComponentProps } from "react"
 import { ReviewItem } from "../components/_components/ReviewSidebar"
 import type { BaseProduct, PlanProduct } from "@/types/bundle"
-
-import camerasData from "@/data/cameras.json"
-import sensorsData from "@/data/sensors.json"
-import accessories from "@/data/accessories.json"
-import plansData from "@/data/plans.json"
+import { useSelection } from "../context"
+import type { Category } from "../context"
 
 type ReviewItemProps = ComponentProps<typeof ReviewItem>
 export type ReviewSection = { title: string; items: ReviewItemProps[] }
 
 const FINANCING_MONTHS = 10
 
-function toReviewItem(product: BaseProduct): ReviewItemProps {
+function toReviewItem(
+  product: BaseProduct,
+  quantity: number,
+  selectedColor: string,
+  onQuantityChange: (quantity: number) => void
+): ReviewItemProps {
+  // Find the color variant image if available
+  const colorVariant = product.colors.find((c) => c.value === selectedColor)
+  const image = colorVariant?.image || product.image
+
   return {
     product: {
       id: product.id,
       name: product.name,
-      image: product.image,
+      image,
       originalPrice: product.price.original,
       discountedPrice: product.price.discounted,
     },
-    quantity: 1,
-    onQuantityChange: () => {},
+    quantity,
+    onQuantityChange,
     showQuantitySelector: true,
   }
 }
@@ -48,17 +54,28 @@ function toPlanItem(plan: PlanProduct): ReviewItemProps {
 }
 
 export function useReviewSummary() {
+  const { state, setQuantity } = useSelection()
+
   return useMemo(() => {
-    const cameras = camerasData.cameras as BaseProduct[]
-    const sensors = sensorsData.sensors as BaseProduct[]
-    const accessoryList = accessories.accessories as BaseProduct[]
-    const plans = plansData.plans as PlanProduct[]
+    // Build sections from actual selections, keyed by category
+    const categoryItems = [
+      { category: "cameras" as Category, title: "Cameras", items: state.cameras },
+      { category: "sensors" as Category, title: "Sensors", items: state.sensors },
+      { category: "accessories" as Category, title: "Accessories", items: state.accessories },
+    ].map(({ category, title, items }) => ({
+      title,
+      items: items.map(({ product, quantity, selectedColor }) =>
+        toReviewItem(product, quantity, selectedColor, (qty) =>
+          setQuantity(category, product.id, qty)
+        )
+      ),
+    }))
+
+    const planItems = state.plan ? [toPlanItem(state.plan.product)] : []
 
     const sections: ReviewSection[] = [
-      { title: "Cameras", items: cameras.slice(0, 2).map(toReviewItem) },
-      { title: "Sensors", items: sensors.map(toReviewItem) },
-      { title: "Accessories", items: accessoryList.map(toReviewItem) },
-      { title: "Plan", items: plans.map(toPlanItem) },
+      ...categoryItems,
+      { title: "Plan", items: planItems },
       {
         title: "",
         items: [
@@ -96,5 +113,5 @@ export function useReviewSummary() {
       savings: originalCents - discountedCents,
       monthly: discountedCents / FINANCING_MONTHS,
     }
-  }, [])
+  }, [state, setQuantity])
 }
